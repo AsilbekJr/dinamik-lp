@@ -1,16 +1,25 @@
-import { Button } from "@/components/ui/button";
+import About from "@/components/about";
+import Carousel from "@/components/carousel";
+import ContactForm from "@/components/contact-form";
+import FaqSection from "@/components/faq";
+import Features from "@/components/featurs";
+import Footer from "@/components/footer";
+import Navigation from "@/components/navigation";
+import Testimonials from "@/components/testimonials";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <div className="flex flex-col gap-4">
-        <Button variant="default">Default</Button>
-        <Button variant="secondary">Secondary</Button>
-        <Button variant="destructive">Destructive</Button>
-        <Button variant="outline">Outline</Button>
-        <Button variant="ghost">Ghost</Button>
-        <Button variant="link">Link</Button>
-      </div>
+    <div className="min-h-screen bg-background">
+      <Navigation />
+      <main>
+        <Carousel />
+        <About />
+        <Features />
+        <Testimonials />
+        <FaqSection />
+        <ContactForm />
+      </main>
+      <Footer />
     </div>
   );
 }
